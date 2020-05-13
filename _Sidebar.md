@@ -1,1 +1,1 @@
-This is a custom sidebar. Super duper.
+This is a custom sidebar. Super duper. Maybe use this as the ToC instead of a page?
